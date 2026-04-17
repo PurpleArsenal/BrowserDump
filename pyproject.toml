@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "browserdump"
+version = "1.0.0"
+description = "Browser credential extraction framework for authorized pentesting"
+authors = ["BrowserDump Team"]
+license = "MIT"
+packages = [{include = "browserdump"}, {include = "modules"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+impacket = ">=0.10.0"
+pycryptodome = ">=3.18.0"
+pycryptodomex = ">=3.11.0"
+dpapick3 = ">=0.7.1"
+pyasn1 = ">=0.4.8"
+
+[tool.poetry.scripts]
+browserdump = "browserdump.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
